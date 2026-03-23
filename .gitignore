@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+build/
+
+# Environment variables (sensitive!)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Server build
+server/dist/
+server/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+*.tsbuildinfo
+*.mjs.map
+
+# Testing
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+.next/
+
+# Vite config timestamps (generated files)
+*.config.ts.timestamp-*
+
+# Bun
+bun.lockb
+
+# Credentials and secrets
+*.pem
+*.key
+credentials.json
+secrets.json

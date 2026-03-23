@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 220 20% 7%;
+    --foreground: 42 50% 95%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 42 50% 95%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 42 50% 95%;
+
+    --primary: 43 95% 55%;
+    --primary-foreground: 220 20% 7%;
+
+    --secondary: 170 50% 38%;
+    --secondary-foreground: 42 50% 95%;
+
+    --muted: 220 15% 15%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 43 95% 55%;
+    --accent-foreground: 220 20% 7%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 43 95% 55%;
+
+    --radius: 0.75rem;
+
+    --gold: 43 95% 55%;
+    --gold-muted: 43 60% 40%;
+    --teal: 170 50% 38%;
+    --cream: 42 50% 95%;
+    --charcoal: 220 20% 7%;
+    --charcoal-light: 220 18% 12%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 220 18% 10%;
+    --sidebar-foreground: 42 50% 95%;
+    --sidebar-primary: 43 95% 55%;
+    --sidebar-primary-foreground: 220 20% 7%;
+    --sidebar-accent: 220 15% 15%;
+    --sidebar-accent-foreground: 42 50% 95%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 43 95% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--gold)), hsl(43, 80%, 70%));
+  }
+
+  .bg-gradient-dark {
+    background: linear-gradient(180deg, hsl(var(--charcoal)) 0%, hsl(var(--charcoal-light)) 100%);
+  }
+
+  .bg-gradient-card {
+    background: linear-gradient(145deg, hsl(var(--charcoal-light)) 0%, hsl(220, 18%, 8%) 100%);
+  }
+
+  .glow-gold {
+    box-shadow: 0 0 40px -10px hsl(var(--gold) / 0.3);
+  }
+
+  .border-glow {
+    border: 1px solid hsl(var(--gold) / 0.2);
+  }
+}
